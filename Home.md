@@ -1,1 +1,1 @@
-Welcome to the DimensionalRift wiki!
+![Logo](https://i.imgur.com/bCSBftK.png)
