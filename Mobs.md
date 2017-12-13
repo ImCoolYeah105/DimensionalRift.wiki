@@ -10,7 +10,7 @@ Skeletons support the army with ranged attacks. Only targets the player. Low hea
 
 Zombie villagers still remember how to use tools, and will use them to drill, bridge, and stack there way to the nexus. Take them out quickly before they have the chance to rip apart your defences! Targets the nexus unless provoked by a player. Medium health and damage, but low speed.
 
-<img src="https://i.imgur.com/SKqNkpN.png?1" width="500">
+<img src="https://i.imgur.com/o4rZGnt.png?1" width="500">
 
 Spiders are fast front line mobs that aggressively seek out players to distract them from the rest of the forces. Low health and damage, high speed.
 
