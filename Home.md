@@ -1,6 +1,6 @@
 ![Logo](https://i.imgur.com/bCSBftK.png)
 
-<img src="https://i.imgur.com/pPz9902.png" width="500">
+<img src="https://i.imgur.com/pPz9902.png">
 
 Dimensional Rift is a datapack that adds a custom PVE "Defend the Nexus" gamemode. Here's how to get started:
 1. Find a good spot for the nexus. It should be somewhat flat, as mobs have difficulty tracking things that are too high/low.
