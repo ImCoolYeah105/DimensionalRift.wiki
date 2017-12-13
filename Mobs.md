@@ -5,3 +5,4 @@ Zombies are an all-around fighter making up the bulk of the mob army. Initially 
 
 Skeletons support the army with ranged attacks. Only targets the player. Low health and speed, but medium damage.
 ![Skeletons](https://i.imgur.com/SKqNkpN.png?1)
+<img src="https://i.imgur.com/SKqNkpN.png?1" width="48">
